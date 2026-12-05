@@ -1,5 +1,5 @@
 /*
-"EXAM PROJECT 2"'s algorithm:
+"HW PROJECT 2"'s algorithm:
 step 1: Start
 step 2: read b and set bulundu = false
 step 3: loop a from 1 to 99
