@@ -1,4 +1,13 @@
-/*  */
+/* 
+HW ALGORITHM:
+step 1: Start
+step 2: loop i from 1 to 9
+step 3: loop j from 1 to 9
+step 4: loop k from 1 to 9
+step 5: calculate ts = 100*i + 10*j + k
+step 6: if ts % i == 0 and ts % j == 0 and ts % k == 0 then print ts
+step 7: Stop
+*/
 
 
 
