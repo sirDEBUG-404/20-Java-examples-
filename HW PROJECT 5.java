@@ -1,4 +1,11 @@
-/*  */
+/*
+"EXAM PROJECT 5"'s algorithm:
+step 1: Start
+step 2: read s
+step 3: calculate sonuc = ((s * 2) / 10) * 5
+step 4: print sonuc
+step 5: Stop
+*/
 
 
 import jdk.jshell.SourceCodeAnalysis;
